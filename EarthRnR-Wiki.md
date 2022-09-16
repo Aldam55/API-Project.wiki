@@ -6,4 +6,8 @@
 
 ## Feature List
 
+### Spots
+
+### Reviews
+
 ## Redux State Shape

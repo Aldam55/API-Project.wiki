@@ -10,8 +10,8 @@ List of [API routes](https://github.com/Aldam55/API-Project/tree/main/backend#ap
 
 Functioning features of the app:
 
-### Spots
+#### Spots
 
-### Reviews
+#### Reviews
 
 ## Redux State Shape

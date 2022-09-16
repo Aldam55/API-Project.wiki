@@ -40,22 +40,5 @@ store = {
       optionalOrderedList: [],
     },
   },
-  bookings: {
-    user: {
-      [bookingId]: {
-        bookingData,
-        Spot: {
-          spotData,
-        },
-      },
-      optionalOrderedList: [],
-    },
-    spot: {
-      [bookingId]: {
-        bookingData,
-      },
-      optionalOrderedList: [],
-    },
-  },
 };
 ```

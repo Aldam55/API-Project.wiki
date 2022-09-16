@@ -1,4 +1,4 @@
-Function features of the app:
+Functioning features of the app:
 
 ## Spots
 

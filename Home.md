@@ -1,4 +1,4 @@
-# Welcome to the EarthnRnR wiki!
+# Welcome to the EarthRnR wiki!
 
 ## [API Documentation](https://github.com/Aldam55/API-Project/wiki/API-Routes)
 

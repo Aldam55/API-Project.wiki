@@ -8,7 +8,7 @@ List of [API routes](https://github.com/Aldam55/API-Project/tree/main/backend#ap
 
 ## Feature List
 
-Functioning features of the app
+Functioning features of the app:
 
 ### Spots
 

@@ -6,8 +6,10 @@ Functioning features of the app:
 * Existing users can log in to check their spots and reviews.
 
 ## Spots
+* Users can view all spots on the splash page as well as view each individual spot.
 * Logged in users can create new spots, make edits to spots that they own, and delete their own spots.
-* Users not logged in only have the ability to view spots on the splash page and individual spots.
+
 
 ## Reviews
+* Users can view all reviews of a spot when navigating to an individual spot's page.
 * Logged in users can leave a review for existing spots, and delete their own reviews.
